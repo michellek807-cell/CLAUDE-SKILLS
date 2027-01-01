@@ -1,53 +1,81 @@
 {
-  "version": 1,
   "skills": {
+    "agent-browser": {
+      "commit": "e8d8cd2531f4b945c2d442b23cdadad7f80d3b80",
+      "computedHash": "36cf8ad2cbff53497cd8d3033903cd1f4221f89d26c1c975a7fef01a2e630172",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github"
+    },
+    "find-skills": {
+      "commit": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "computedHash": "dbae978a235df400b15918518c12b274a8d31665b0f4114ecfd1154d0e5d6ae1",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "grill-me": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
+    "grilling": {
+      "commit": "558baad362af1352fb24c7998d758ba15ed8d581",
+      "computedHash": "d5a97de4772ce8bd340be2870235fe94a0c97ec19cfb33f1d9459d59a9dbbd40",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github"
+    },
     "higgsfield-brandkit": {
-      "source": "higgsfield-ai/skills",
-      "sourceType": "github",
+      "computedHash": "86dd25b955b23ead8683b915cc5199cf30cc14b3a84781016f2653f51ee6f847",
       "skillPath": "higgsfield-brandkit/SKILL.md",
-      "computedHash": "3c5b83c84675165be9395e01b574b92813385187912bf07cf9e1dceb4d0b67b1"
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
     },
     "higgsfield-generate": {
-      "source": "higgsfield-ai/skills",
-      "sourceType": "github",
+      "computedHash": "1e05db41a5db4f1fe1a7fe2ba987424aaf3ab5563f5a1bc7eac8d2bc0312861b",
       "skillPath": "higgsfield-generate/SKILL.md",
-      "computedHash": "28871703b1a3a3cbedbf174330babcc257735a7707becd338c23d72ae5aaa2b8"
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
     },
     "higgsfield-marketplace-cards": {
-      "source": "higgsfield-ai/skills",
-      "sourceType": "github",
+      "computedHash": "a59c1f9d195d2bf29d9f4548e37c08c29853ba3db7004148a144f927db3533b1",
       "skillPath": "higgsfield-marketplace-cards/SKILL.md",
-      "computedHash": "7a08d374b9f962737fb8c8ff7f8e323fc4d2ab02281b6723c4631146b4892701"
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
     },
     "higgsfield-product-photoshoot": {
-      "source": "higgsfield-ai/skills",
-      "sourceType": "github",
+      "computedHash": "51089c69cba9a9a8302a5e8f161ce9b558410b10ee9796035da29a3c77b7ba77",
       "skillPath": "higgsfield-product-photoshoot/SKILL.md",
-      "computedHash": "11ed02298e09d067f96b7347d34e1dea8abb3ca058f714ac3cf70602176a4263"
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
     },
     "higgsfield-soul-id": {
-      "source": "higgsfield-ai/skills",
-      "sourceType": "github",
+      "computedHash": "6ce6bed3bfebee56653cb04803b39e31a8ef42d672a4f2cb1c819e23396d09a2",
       "skillPath": "higgsfield-soul-id/SKILL.md",
-      "computedHash": "ff8418fe5fe936d65898601e28bb282c4c47c0fc0cd5c3e54e1c75565609683a"
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
     },
     "higgsfield-video-explainer": {
-      "source": "higgsfield-ai/skills",
-      "sourceType": "github",
+      "computedHash": "559f8dd672c6e6df2f855b9efda1a761cfb6480c1f6c7ccf18c9ebb264e7789d",
       "skillPath": "higgsfield-video-explainer/SKILL.md",
-      "computedHash": "d8643f2e983acde62e2e2d0c047912f295851dff5f967d7214fbaedadc3bc5ad"
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
     },
     "higgsfield-websites": {
-      "source": "higgsfield-ai/skills",
-      "sourceType": "github",
+      "computedHash": "22e5317ac4f820fc151b4dbffac429024fd04eee2ff4ac8945c2b27d0c37e2e7",
       "skillPath": "higgsfield-websites/SKILL.md",
-      "computedHash": "dafe6953f4b0e34b4dffddb39783f81d117481b193c9a141281f20c7746daf11"
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
     },
     "higgsfield-youtube-thumbnail": {
-      "source": "higgsfield-ai/skills",
-      "sourceType": "github",
+      "computedHash": "40c2a7a4d82d989ce391d5dd0652ce0d3269934a1a5ceaca53f417a24f9acef0",
       "skillPath": "higgsfield-youtube-thumbnail/SKILL.md",
-      "computedHash": "aade6ad4febf121bfd20feefb21c4e838043ac3d08edb33ea9e2574569d4b381"
+      "source": "higgsfield-ai/skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
